@@ -1,0 +1,6 @@
+5309.8s	191	A {'ae': 49, 'recall': 56.650000000000006, 'added': 3, 'lost': 3, 'win': 1, 'loss': 1, 'direct': 30, 'selected': 190, 'AE_pct': 72.05882352941177, 'Recall_pct': 83.30882352941178}
+5309.8s	192	B {'ae': 51, 'recall': 57.650000000000006, 'added': 3, 'lost': 0, 'win': 2, 'loss': 0, 'direct': 37, 'selected': 163, 'AE_pct': 75.0, 'Recall_pct': 84.7794117647059}
+5309.8s	193	C {'ae': 49, 'recall': 56.06666666666666, 'added': 7, 'lost': 8, 'win': 3, 'loss': 3, 'direct': 58, 'selected': 668, 'AE_pct': 72.05882352941177, 'Recall_pct': 82.45098039215685}
+5309.8s	194	D {'ae': 51, 'recall': 58.03333333333333, 'added': 6, 'lost': 3, 'win': 3, 'loss': 1, 'direct': 43, 'selected': 191, 'AE_pct': 75.0, 'Recall_pct': 85.34313725490196}
+5309.8s	195	E {'ae': 46, 'recall': 54.81666666666667, 'added': 7, 'lost': 13, 'win': 2, 'loss': 5, 'direct': 7, 'selected': 495, 'AE_pct': 67.6470588235294, 'Recall_pct': 80.61274509803923}
+5309.8s	196	COMPLETE 340 baseline deviations []

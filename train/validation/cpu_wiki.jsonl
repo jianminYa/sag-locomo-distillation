@@ -1,0 +1,1 @@
+{"step": 1, "attempt": 1, "seconds": 71.456041744, "grad": 0.18617311120033264, "source": "train-00001-of-00002.parquet", "size": 50, "tokens": 6238, "hops": 2, "loss": 1.3338537216186523}

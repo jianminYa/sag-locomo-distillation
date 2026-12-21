@@ -1,0 +1,6 @@
+transformers==4.57.3
+peft==0.18.0
+sentence-transformers==5.1.2
+ijson>=3.3
+faiss-cpu>=1.9
+pyarrow>=17

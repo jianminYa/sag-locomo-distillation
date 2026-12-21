@@ -1,0 +1,1 @@
+{"adapter": "/kaggle/input/datasets/jianminya/sag-v2-medium-385165785-recovery/runs/medium/mixed/step-00300", "context": 5504, "cpu_stream": false, "datasets": ["locomo"], "ks": [20], "limit": 100, "model": "Qwen/Qwen3-1.7B", "out": "/kaggle/working/runs/medium/eval-dev/mixed", "seed": 42, "split": "dev"}

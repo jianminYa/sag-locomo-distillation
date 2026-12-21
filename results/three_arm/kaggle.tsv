@@ -1,0 +1,254 @@
+104.8s	58	jev READY Tesla T4 5184 [[2152], [9693]]
+104.8s	59	gold READY Tesla T4 5184 [[2152], [9693]]
+105.0s	60	jev READY Tesla T4 5184 [[2152], [9693]]
+105.0s	61	gold READY Tesla T4 5184 [[2152], [9693]]
+110.3s	62	jevgold TRAIN TRAIN 1 162 7.73521
+110.5s	64	jevgold TRAIN TRAIN 1 162 7.73521
+138.3s	66	jev TRAIN 10 162 1.82166
+138.5s	67	jev TRAIN 10 162 1.82166
+139.3s	68	gold TRAIN 10 162 1.86025
+139.5s	69	gold TRAIN 10 162 1.86025
+170.3s	70	jev TRAIN 20 162 0.74335
+170.5s	71	jev TRAIN 20 162 0.74335
+171.6s	72	gold TRAIN 20 162 0.56379
+171.8s	73	gold TRAIN 20 162 0.56379
+202.9s	74	jev TRAIN 30 162 0.33855
+203.1s	75	jev TRAIN 30 162 0.33855
+204.7s	76	gold TRAIN 30 162 0.00011
+204.9s	77	gold TRAIN 30 162 0.00011
+236.2s	78	jev TRAIN 40 162 0.24435
+236.4s	79	jev TRAIN 40 162 0.24435
+239.4s	80	gold TRAIN 40 162 0.00107
+239.6s	81	gold TRAIN 40 162 0.00107
+270.3s	82	jev TRAIN 50 162 0.23238
+270.5s	83	jev TRAIN 50 162 0.23238
+274.7s	84	gold TRAIN 50 162 0.01412
+274.9s	85	gold TRAIN 50 162 0.01412
+305.3s	86	jev TRAIN 60 162 0.3218
+305.5s	87	jev TRAIN 60 162 0.3218
+310.1s	88	gold TRAIN 60 162 0.35376
+310.3s	89	gold TRAIN 60 162 0.35376
+340.0s	90	jev TRAIN 70 162 0.27656
+340.2s	91	jev TRAIN 70 162 0.27656
+345.4s	92	gold TRAIN 70 162 0.05893
+345.6s	93	gold TRAIN 70 162 0.05893
+374.7s	94	jev TRAIN 80 162 0.26355
+374.9s	95	jev TRAIN 80 162 0.26355
+380.9s	96	gold TRAIN 80 162 0.10882
+381.1s	97	gold TRAIN 80 162 0.10882
+409.7s	98	jev TRAIN 90 162 0.35679
+409.9s	99	jev TRAIN 90 162 0.35679
+416.8s	100	gold TRAIN 90 162 0.20657
+417.0s	101	gold TRAIN 90 162 0.20657
+444.6s	102	jev TRAIN 100 162 0.21
+444.8s	103	jev TRAIN 100 162 0.21
+452.5s	104	gold TRAIN 100 162 0.00779
+452.7s	105	gold TRAIN 100 162 0.00779
+480.4s	106	jev TRAIN 110 162 0.2277
+480.6s	107	jev TRAIN 110 162 0.2277
+488.9s	108	gold TRAIN 110 162 0.05992
+489.1s	109	gold TRAIN 110 162 0.05992
+515.7s	110	jev TRAIN 120 162 0.24216
+515.9s	111	jev TRAIN 120 162 0.24216
+525.0s	112	gold TRAIN 120 162 0.04598
+525.2s	113	gold TRAIN 120 162 0.04598
+551.1s	114	jev TRAIN 130 162 0.26239
+551.4s	115	jev TRAIN 130 162 0.26239
+561.2s	116	gold TRAIN 130 162 0.01276
+561.4s	117	gold TRAIN 130 162 0.01276
+586.5s	118	jev TRAIN 140 162 0.22992
+586.7s	119	jev TRAIN 140 162 0.22992
+597.3s	120	gold TRAIN 140 162 0.00647
+597.5s	121	gold TRAIN 140 162 0.00647
+621.2s	122	jev TRAIN 150 162 0.3059
+621.4s	123	jev TRAIN 150 162 0.3059
+632.6s	124	gold TRAIN 150 162 0.284
+632.8s	125	gold TRAIN 150 162 0.284
+655.9s	126	jev TRAIN 160 162 0.23601
+656.2s	127	jev TRAIN 160 162 0.23601
+662.9s	128	jev TRAIN 162 162 0.29737
+663.1s	129	jev TRAIN 162 162 0.29737
+667.6s	130	base0 1 / 267 AE hits 1 Recall 1.0 sec 4
+667.8s	131	base0 1 / 267 AE hits 1 Recall 1.0 sec 4
+668.2s	132	gold TRAIN 160 162 0.00833
+668.4s	133	gold TRAIN 160 162 0.00833
+675.2s	134	gold TRAIN 162 162 0.07819
+675.4s	135	gold TRAIN 162 162 0.07819
+680.2s	136	base1 1 / 266 AE hits 1 Recall 1.0 sec 5
+680.4s	137	base1 1 / 266 AE hits 1 Recall 1.0 sec 5
+751.3s	138	base0 20 / 267 AE hits 17 Recall 0.9 sec 88
+751.5s	139	base0 20 / 267 AE hits 17 Recall 0.9 sec 88
+766.3s	140	base1 20 / 266 AE hits 17 Recall 0.9375 sec 91
+766.5s	141	base1 20 / 266 AE hits 17 Recall 0.9375 sec 91
+839.1s	142	base0 40 / 267 AE hits 28 Recall 0.8333 sec 176
+839.3s	143	base0 40 / 267 AE hits 28 Recall 0.8333 sec 176
+858.4s	144	base1 40 / 266 AE hits 26 Recall 0.795 sec 183
+858.6s	145	base1 40 / 266 AE hits 26 Recall 0.795 sec 183
+926.9s	146	base0 60 / 267 AE hits 46 Recall 0.8722 sec 264
+927.1s	147	base0 60 / 267 AE hits 46 Recall 0.8722 sec 264
+947.5s	148	base1 60 / 266 AE hits 43 Recall 0.8283 sec 272
+947.7s	149	base1 60 / 266 AE hits 43 Recall 0.8283 sec 272
+1012.5s	150	base0 80 / 267 AE hits 60 Recall 0.8479 sec 349
+1012.7s	151	base0 80 / 267 AE hits 60 Recall 0.8479 sec 349
+1036.9s	152	base1 80 / 266 AE hits 54 Recall 0.8 sec 361
+1037.1s	153	base1 80 / 266 AE hits 54 Recall 0.8 sec 361
+1101.3s	154	base0 100 / 267 AE hits 71 Recall 0.8306 sec 438
+1101.5s	155	base0 100 / 267 AE hits 71 Recall 0.8306 sec 438
+1127.3s	156	base1 100 / 266 AE hits 65 Recall 0.803 sec 452
+1127.5s	157	base1 100 / 266 AE hits 65 Recall 0.803 sec 452
+1189.7s	158	base0 120 / 267 AE hits 82 Recall 0.8239 sec 526
+1189.9s	159	base0 120 / 267 AE hits 82 Recall 0.8239 sec 526
+1217.6s	160	base1 120 / 266 AE hits 78 Recall 0.7893 sec 542
+1217.8s	161	base1 120 / 266 AE hits 78 Recall 0.7893 sec 542
+1279.0s	162	base0 140 / 267 AE hits 93 Recall 0.8038 sec 616
+1279.2s	163	base0 140 / 267 AE hits 93 Recall 0.8038 sec 616
+1309.5s	164	base1 140 / 266 AE hits 86 Recall 0.767 sec 634
+1309.7s	165	base1 140 / 266 AE hits 86 Recall 0.767 sec 634
+1366.7s	166	base0 160 / 267 AE hits 108 Recall 0.8085 sec 703
+1366.9s	167	base0 160 / 267 AE hits 108 Recall 0.8085 sec 703
+1400.3s	168	base1 160 / 266 AE hits 100 Recall 0.7737 sec 725
+1400.5s	169	base1 160 / 266 AE hits 100 Recall 0.7737 sec 725
+1455.0s	170	base0 180 / 267 AE hits 122 Recall 0.8168 sec 792
+1455.2s	171	base0 180 / 267 AE hits 122 Recall 0.8168 sec 792
+1491.0s	172	base1 180 / 266 AE hits 115 Recall 0.7772 sec 815
+1491.2s	173	base1 180 / 266 AE hits 115 Recall 0.7772 sec 815
+1541.7s	174	base0 200 / 267 AE hits 139 Recall 0.8252 sec 878
+1541.9s	175	base0 200 / 267 AE hits 139 Recall 0.8252 sec 878
+1581.6s	176	base1 200 / 266 AE hits 128 Recall 0.7837 sec 906
+1581.8s	177	base1 200 / 266 AE hits 128 Recall 0.7837 sec 906
+1633.3s	178	base0 220 / 267 AE hits 150 Recall 0.8187 sec 970
+1633.5s	179	base0 220 / 267 AE hits 150 Recall 0.8187 sec 970
+1676.6s	180	base1 220 / 266 AE hits 141 Recall 0.7891 sec 1001
+1676.8s	181	base1 220 / 266 AE hits 141 Recall 0.7891 sec 1001
+1723.8s	182	base0 240 / 267 AE hits 166 Recall 0.8264 sec 1061
+1724.0s	183	base0 240 / 267 AE hits 166 Recall 0.8264 sec 1061
+1770.7s	184	base1 240 / 266 AE hits 156 Recall 0.7955 sec 1095
+1770.9s	185	base1 240 / 266 AE hits 156 Recall 0.7955 sec 1095
+1816.0s	186	base0 260 / 267 AE hits 182 Recall 0.8308 sec 1153
+1816.2s	187	base0 260 / 267 AE hits 182 Recall 0.8308 sec 1153
+1848.3s	188	base0 267 / 267 AE hits 186 Recall 0.8299 sec 1185
+1848.5s	189	base0 267 / 267 AE hits 186 Recall 0.8299 sec 1185
+1852.9s	190	jev 1 / 533 AE hits 1 Recall 1.0 sec 5
+1853.1s	191	jev 1 / 533 AE hits 1 Recall 1.0 sec 5
+1866.0s	192	base1 260 / 266 AE hits 170 Recall 0.7965 sec 1190
+1866.2s	193	base1 260 / 266 AE hits 170 Recall 0.7965 sec 1190
+1895.4s	194	base1 266 / 266 AE hits 174 Recall 0.7974 sec 1220
+1895.6s	195	base1 266 / 266 AE hits 174 Recall 0.7974 sec 1220
+1900.1s	196	gold 1 / 533 AE hits 1 Recall 1.0 sec 5
+1900.3s	197	gold 1 / 533 AE hits 1 Recall 1.0 sec 5
+1942.7s	198	jev 20 / 533 AE hits 19 Recall 0.9667 sec 94
+1943.0s	199	jev 20 / 533 AE hits 19 Recall 0.9667 sec 94
+1992.8s	200	gold 20 / 533 AE hits 19 Recall 0.9667 sec 97
+1993.0s	201	gold 20 / 533 AE hits 19 Recall 0.9667 sec 97
+2037.6s	202	jev 40 / 533 AE hits 35 Recall 0.9167 sec 189
+2037.8s	203	jev 40 / 533 AE hits 35 Recall 0.9167 sec 189
+2090.5s	204	gold 40 / 533 AE hits 35 Recall 0.9437 sec 195
+2090.7s	205	gold 40 / 533 AE hits 35 Recall 0.9437 sec 195
+2133.2s	206	jev 60 / 533 AE hits 47 Recall 0.8611 sec 285
+2133.4s	207	jev 60 / 533 AE hits 47 Recall 0.8611 sec 285
+2189.0s	208	gold 60 / 533 AE hits 47 Recall 0.8792 sec 294
+2189.2s	209	gold 60 / 533 AE hits 47 Recall 0.8792 sec 294
+2228.7s	210	jev 80 / 533 AE hits 61 Recall 0.861 sec 380
+2228.9s	211	jev 80 / 533 AE hits 61 Recall 0.861 sec 380
+2287.2s	212	gold 80 / 533 AE hits 60 Recall 0.8683 sec 392
+2287.4s	213	gold 80 / 533 AE hits 60 Recall 0.8683 sec 392
+2323.6s	214	jev 100 / 533 AE hits 78 Recall 0.8733 sec 475
+2323.9s	215	jev 100 / 533 AE hits 78 Recall 0.8733 sec 475
+2385.1s	216	gold 100 / 533 AE hits 77 Recall 0.8767 sec 490
+2385.3s	217	gold 100 / 533 AE hits 77 Recall 0.8767 sec 490
+2416.9s	218	jev 120 / 533 AE hits 97 Recall 0.8928 sec 569
+2417.1s	219	jev 120 / 533 AE hits 97 Recall 0.8928 sec 569
+2481.1s	220	gold 120 / 533 AE hits 96 Recall 0.8956 sec 586
+2481.4s	221	gold 120 / 533 AE hits 96 Recall 0.8956 sec 586
+2510.1s	222	jev 140 / 533 AE hits 114 Recall 0.8938 sec 662
+2510.3s	223	jev 140 / 533 AE hits 114 Recall 0.8938 sec 662
+2577.0s	224	gold 140 / 533 AE hits 113 Recall 0.8962 sec 682
+2577.2s	225	gold 140 / 533 AE hits 113 Recall 0.8962 sec 682
+2603.6s	226	jev 160 / 533 AE hits 124 Recall 0.8675 sec 755
+2603.8s	227	jev 160 / 533 AE hits 124 Recall 0.8675 sec 755
+2673.2s	228	gold 160 / 533 AE hits 121 Recall 0.8652 sec 778
+2673.4s	229	gold 160 / 533 AE hits 121 Recall 0.8652 sec 778
+2698.5s	230	jev 180 / 533 AE hits 138 Recall 0.8667 sec 850
+2698.7s	231	jev 180 / 533 AE hits 138 Recall 0.8667 sec 850
+2770.9s	232	gold 180 / 533 AE hits 134 Recall 0.8621 sec 876
+2771.1s	233	gold 180 / 533 AE hits 134 Recall 0.8621 sec 876
+2794.3s	234	jev 200 / 533 AE hits 149 Recall 0.8576 sec 946
+2794.5s	235	jev 200 / 533 AE hits 149 Recall 0.8576 sec 946
+2869.5s	236	gold 200 / 533 AE hits 144 Recall 0.853 sec 974
+2869.7s	237	gold 200 / 533 AE hits 144 Recall 0.853 sec 974
+2889.1s	238	jev 220 / 533 AE hits 163 Recall 0.8523 sec 1041
+2889.3s	239	jev 220 / 533 AE hits 163 Recall 0.8523 sec 1041
+2967.1s	240	gold 220 / 533 AE hits 157 Recall 0.8466 sec 1072
+2967.3s	241	gold 220 / 533 AE hits 157 Recall 0.8466 sec 1072
+2984.5s	242	jev 240 / 533 AE hits 174 Recall 0.8428 sec 1136
+2984.7s	243	jev 240 / 533 AE hits 174 Recall 0.8428 sec 1136
+3065.3s	244	gold 240 / 533 AE hits 169 Recall 0.8417 sec 1170
+3065.5s	245	gold 240 / 533 AE hits 169 Recall 0.8417 sec 1170
+3080.7s	246	jev 260 / 533 AE hits 184 Recall 0.8337 sec 1232
+3080.9s	247	jev 260 / 533 AE hits 184 Recall 0.8337 sec 1232
+3164.4s	248	gold 260 / 533 AE hits 180 Recall 0.834 sec 1269
+3164.6s	249	gold 260 / 533 AE hits 180 Recall 0.834 sec 1269
+3177.3s	250	jev 280 / 533 AE hits 195 Recall 0.8292 sec 1329
+3177.5s	251	jev 280 / 533 AE hits 195 Recall 0.8292 sec 1329
+3264.0s	252	gold 280 / 533 AE hits 189 Recall 0.8224 sec 1369
+3264.2s	253	gold 280 / 533 AE hits 189 Recall 0.8224 sec 1369
+3272.7s	254	jev 300 / 533 AE hits 208 Recall 0.8262 sec 1424
+3272.9s	255	jev 300 / 533 AE hits 208 Recall 0.8262 sec 1424
+3362.2s	256	gold 300 / 533 AE hits 204 Recall 0.8226 sec 1467
+3362.4s	257	gold 300 / 533 AE hits 204 Recall 0.8226 sec 1467
+3367.3s	258	jev 320 / 533 AE hits 223 Recall 0.8264 sec 1519
+3367.5s	259	jev 320 / 533 AE hits 223 Recall 0.8264 sec 1519
+3459.6s	260	gold 320 / 533 AE hits 221 Recall 0.8287 sec 1564
+3459.8s	261	gold 320 / 533 AE hits 221 Recall 0.8287 sec 1564
+3464.4s	262	jev 340 / 533 AE hits 237 Recall 0.8276 sec 1616
+3464.6s	263	jev 340 / 533 AE hits 237 Recall 0.8276 sec 1616
+3557.8s	264	jev 360 / 533 AE hits 254 Recall 0.8344 sec 1710
+3558.0s	265	jev 360 / 533 AE hits 254 Recall 0.8344 sec 1710
+3559.6s	266	gold 340 / 533 AE hits 235 Recall 0.8289 sec 1664
+3559.8s	267	gold 340 / 533 AE hits 235 Recall 0.8289 sec 1664
+3651.7s	268	jev 380 / 533 AE hits 272 Recall 0.8413 sec 1803
+3651.9s	269	jev 380 / 533 AE hits 272 Recall 0.8413 sec 1803
+3655.7s	270	gold 360 / 533 AE hits 252 Recall 0.8356 sec 1760
+3655.9s	271	gold 360 / 533 AE hits 252 Recall 0.8356 sec 1760
+3746.5s	272	jev 400 / 533 AE hits 284 Recall 0.8361 sec 1898
+3746.7s	273	jev 400 / 533 AE hits 284 Recall 0.8361 sec 1898
+3752.4s	274	gold 380 / 533 AE hits 269 Recall 0.8399 sec 1857
+3752.6s	275	gold 380 / 533 AE hits 269 Recall 0.8399 sec 1857
+3846.1s	276	jev 420 / 533 AE hits 297 Recall 0.8361 sec 1998
+3846.3s	277	jev 420 / 533 AE hits 297 Recall 0.8361 sec 1998
+3849.8s	278	gold 400 / 533 AE hits 282 Recall 0.8371 sec 1954
+3850.0s	279	gold 400 / 533 AE hits 282 Recall 0.8371 sec 1954
+3945.4s	280	jev 440 / 533 AE hits 309 Recall 0.8331 sec 2097
+3945.6s	281	jev 440 / 533 AE hits 309 Recall 0.8331 sec 2097
+3952.3s	282	gold 420 / 533 AE hits 294 Recall 0.8357 sec 2057
+3952.5s	283	gold 420 / 533 AE hits 294 Recall 0.8357 sec 2057
+4044.0s	284	jev 460 / 533 AE hits 323 Recall 0.8345 sec 2196
+4044.2s	285	jev 460 / 533 AE hits 323 Recall 0.8345 sec 2196
+4054.5s	286	gold 440 / 533 AE hits 306 Recall 0.8344 sec 2159
+4054.7s	287	gold 440 / 533 AE hits 306 Recall 0.8344 sec 2159
+4142.1s	288	jev 480 / 533 AE hits 338 Recall 0.8365 sec 2294
+4142.3s	289	jev 480 / 533 AE hits 338 Recall 0.8365 sec 2294
+4155.8s	290	gold 460 / 533 AE hits 320 Recall 0.8361 sec 2260
+4156.1s	291	gold 460 / 533 AE hits 320 Recall 0.8361 sec 2260
+4242.2s	292	jev 500 / 533 AE hits 353 Recall 0.8369 sec 2394
+4242.4s	293	jev 500 / 533 AE hits 353 Recall 0.8369 sec 2394
+4256.8s	294	gold 480 / 533 AE hits 335 Recall 0.8388 sec 2361
+4257.0s	295	gold 480 / 533 AE hits 335 Recall 0.8388 sec 2361
+4341.6s	296	jev 520 / 533 AE hits 370 Recall 0.8406 sec 2493
+4341.8s	297	jev 520 / 533 AE hits 370 Recall 0.8406 sec 2493
+4359.8s	298	gold 500 / 533 AE hits 349 Recall 0.8391 sec 2464
+4360.0s	299	gold 500 / 533 AE hits 349 Recall 0.8391 sec 2464
+4407.2s	300	jev 533 / 533 AE hits 379 Recall 0.8421 sec 2559
+4407.2s	301	jev DONE truncated {}
+4407.4s	302	jev 533 / 533 AE hits 379 Recall 0.8421 sec 2559
+4407.4s	303	jev DONE truncated {}
+4462.4s	304	gold 520 / 533 AE hits 365 Recall 0.8401 sec 2567
+4462.6s	305	gold 520 / 533 AE hits 365 Recall 0.8401 sec 2567
+4529.8s	306	gold 533 / 533 AE hits 373 Recall 0.8401 sec 2634
+4529.8s	307	gold DONE truncated {}
+4530.0s	308	gold 533 / 533 AE hits 373 Recall 0.8401 sec 2634
+4530.0s	309	gold DONE truncated {}
+4532.5s	310	RESULT base {'n': 533, 'hits': 360, 'AE': 67.54221388367729, 'Recall': 81.36536227999642}
+4532.5s	311	RESULT jev {'n': 533, 'hits': 379, 'AE': 71.10694183864915, 'Recall': 84.21193305339646}
+4532.5s	312	RESULT gold {'n': 533, 'hits': 373, 'AE': 69.98123827392119, 'Recall': 84.01151017004676}
+4532.5s	313	COMPLETE 1599 predictions

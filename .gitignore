@@ -1,0 +1,10 @@
+.env*
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.zip
+*.gz
+runs/
+work/
+results/selector_data/
